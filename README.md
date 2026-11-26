@@ -4,7 +4,7 @@ A meetup moves while people are on their way. The organizer posts the new locati
 
 **Heads Up: Even Realities Hackathon 2026 · Messaging & News**
 
-[Project description](app/submission/project-description.md) · [Hackathon brief](https://dorahacks.io/hackathon/even-realities/detail#submission-and-rules)
+[30-second demo video](app/submission/PlanShift-demo-1080p.mp4) · [Project description](app/submission/project-description.md) · [Hackathon brief](https://dorahacks.io/hackathon/even-realities/detail#submission-and-rules)
 
 ## What the demo shows
 

@@ -4,7 +4,7 @@ All open work, of every kind. Delete done work (its entry stays in `history/`). 
 
 ## 1. Queue
 
-- Prepare the hackathon submission. Requirements are in `project/planshift.md`.
+- Publish the repository and demo, then submit on DoraHacks when the owner authorizes it. Requirements are in `project/planshift.md`.
 
 ## 2. Scheduled
 
@@ -18,4 +18,4 @@ All open work, of every kind. Delete done work (its entry stays in `history/`). 
 
 ## 4. Later and watch
 
-- Before recording, check that the temporary tunnel and local simulator are still running.
+- None.
