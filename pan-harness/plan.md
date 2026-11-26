@@ -4,7 +4,7 @@ All open work, of every kind. Delete done work (its entry stays in `history/`). 
 
 ## 1. Queue
 
-- Verify Telegram → Serverless → HTTPS relay → simulator once the tunnel is approved. Setup and criteria are in `README.md` and `project/planshift.md`.
+- Verify Telegram → Serverless → HTTPS relay → simulator once an approved tunnel is available. Setup and criteria are in `README.md` and `project/planshift.md`.
 
 ## 2. Scheduled
 
