@@ -1,0 +1,29 @@
+{
+  "start_limit_bytes": 21504,
+  "doc_limit_bytes": 40960,
+  "path_bases": [],
+  "path_prefixes": [
+    "pan-harness",
+    "project",
+    "playbooks",
+    "scripts",
+    "references",
+    "history",
+    "archive",
+    "tests",
+    "docs",
+    "src",
+    "app"
+  ],
+  "secret_paths": [],
+  "fields_from": {},
+  "co_change": {},
+  "markers": {
+    "scope": "all",
+    "paths": [],
+    "patterns": []
+  },
+  "never_track": [],
+  "track_ok": [],
+  "large_file_mb": 50
+}

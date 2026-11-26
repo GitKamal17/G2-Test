@@ -2,3 +2,9 @@
 .agents/skills/ph-*/
 .agents/skills/.pan-harness.json
 # <<< pan-harness tools <<<
+
+# Local credentials
+**/.tgcloud/credentials
+.env
+.env.*
+!.env.example
