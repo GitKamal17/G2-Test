@@ -1,0 +1,4 @@
+# >>> pan-harness tools (npx @jiemurat/pan-harness) >>>
+.agents/skills/ph-*/
+.agents/skills/.pan-harness.json
+# <<< pan-harness tools <<<
