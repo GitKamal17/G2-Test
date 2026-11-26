@@ -19,9 +19,16 @@
   "fields_from": {},
   "co_change": {},
   "markers": {
-    "scope": "all",
-    "paths": [],
-    "patterns": []
+    "scope": "changed",
+    "paths": [
+      "app/src/**/*.js",
+      "app/tgcloud/**/*.js"
+    ],
+    "patterns": [
+      "\\bdebugger\\b",
+      "\\bTODO\\b",
+      "\\bFIXME\\b"
+    ]
   },
   "never_track": [],
   "track_ok": [],

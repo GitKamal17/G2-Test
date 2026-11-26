@@ -4,7 +4,7 @@ Pan-harness (Panoramic Harness) is this project's harness: `AGENTS.md` (project,
 
 ## Profile
 
-Profile: live-system=no, code=no, sensitive-data=secrets
+Profile: live-system=no, code=yes, sensitive-data=secrets
 
 The profile sets the parts of the standard the project needs; the reason: D1.
 
@@ -28,7 +28,11 @@ Each fact in one place, the other files link to it; all in `pan-harness/`:
 
 ## Project checks
 
-Run `node pan-harness/scripts/pan-harness-check.mjs` and `node pan-harness/scripts/secret-check.mjs` from the project root. App checks are pending the first implementation.
+Run `node pan-harness/scripts/pan-harness-check.mjs` and `node pan-harness/scripts/secret-check.mjs` from the project root. Full check: `npm --prefix app run build` and `npm --prefix app test` (2026-11-26: build and 3 tests passed).
+
+- **Fast check:** `npm --prefix app test` (2026-11-26: 3 passed; requires loopback sockets).
+- **See the result:** Run the official simulator fixture flow in `README.md` (2026-11-26: two updates and two taps passed).
+- **Logs:** Relay terminal and Even Hub simulator console.
 
 Standard: pan-harness 3.21.12
 Updated: 2026-11-26

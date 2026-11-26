@@ -1,0 +1,22 @@
+{
+  "name": "planshift",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env relay.mjs",
+    "fixture": "PLANSHIFT_FIXTURE=1 node relay.mjs",
+    "test": "node --test",
+    "bot:configure": "node --env-file-if-exists=.env configure-bot.mjs"
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "0.0.16"
+  },
+  "devDependencies": {
+    "@evenrealities/evenhub-simulator": "0.9.5",
+    "@tgcloud/cli": "0.2.0",
+    "vite": "7.3.1"
+  }
+}

@@ -4,7 +4,7 @@ All open work, of every kind. Delete done work (its entry stays in `history/`). 
 
 ## 1. Queue
 
-- PlanShift first demo slice. Prove one fictional plan update and one G2 acknowledgment round trip. Use `project/planshift.md` for the demo criteria and the Telegram Serverless constraint.
+- PlanShift live demo verification. When the dedicated test bot and group are ready, bring up the HTTPS relay, deploy the Serverless handler and prove a real group update plus an official simulator acknowledgment. Follow `README.md` and `project/planshift.md`.
 
 ## 2. Scheduled
 
@@ -18,4 +18,4 @@ All open work, of every kind. Delete done work (its entry stays in `history/`). 
 
 ## 4. Later and watch
 
-- Confirm access to Telegram Serverless when preparing the first integration. Record account access and the bridge round trip separately.
+- Record the live test outcome after the owner creates the dedicated bot and test group.

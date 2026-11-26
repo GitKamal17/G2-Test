@@ -4,19 +4,19 @@ The project's structure and what is where. Link to what the code, the folder str
 
 ## Overview
 
-The project is at setup. See `project/planshift.md` for the planned G2 and Telegram components and their integration status.
+The first implementation runs locally. See `project/planshift.md` for the planned G2 and Telegram components and their integration status.
 
 ## Components
 
 | Component | Purpose | Location | Details |
 |---|---|---|---|
-| PlanShift app and demo | First implementation pending | `app/` | `project/planshift.md` |
+| PlanShift app and demo | Official simulator fixture verified | `app/` | `project/planshift.md` |
 
 ## External services
 
 | Service | Purpose | Limits | Secret name |
 |---|---|---|---|
-| Telegram Serverless | Planned bot runtime | Mini App endpoints require Telegram context. See `project/planshift.md`. | `TGCLOUD_TOKEN` |
+| Telegram Serverless | Bot runtime implementation awaiting deployment | Mini App endpoints require Telegram context. See `project/planshift.md`. | `TGCLOUD_TOKEN` |
 | Even Hub | G2 WebView and simulator | Active-app display | None |
 
 ## Secrets

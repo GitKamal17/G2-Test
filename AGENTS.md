@@ -23,7 +23,8 @@ The hard rules in short (details: `## Rules`): every rule whose breach can do ha
 2. Look at `git status` and `git log --oneline -5`. For committed work marked `pending` in `pan-harness/history/`, write its commit number in place of `pending`; with no other commit in the session, commit this fix alone after the check (R3).
 3. Resume an active or waiting task from `pan-harness/handoff.md`. Compare `git status` against its changed files (R13). For parallel tasks, use the task named by the owner or follow the `Action:` from `node pan-harness/scripts/pan-harness-check.mjs --tree`. For a task in planning, use its file linked from `pan-harness/plan.md`. For a task in a subfolder with its own harness, use that folder's session start (R22).
 4. List the folders below this one with their own harness: `node pan-harness/scripts/pan-harness-check.mjs --harnesses` (no output: none). When a task touches one of them, work it by that folder's harness (R22) and tell the owner which way: a session opened in that folder, or, where no session can be started, its harness worked by yourself. When it prints `ph-update due` (main-agent only), run `npm view @jiemurat/pan-harness version`: newer than `Standard:`, ask the owner whether to run `/ph-update` and run it on a yes; otherwise, or on a no, write today as `checked` on the `Updated:` line of `PAN-HARNESS.md` and commit it alone (`Update check: <date>`); when `npm view` fails, do nothing.
-5. Read other files only when needed (`PAN-HARNESS.md` → `Map`), a file over 10 KB part by part by its `## Contents`.
+5. Before each task that changes the artifacts, a small change too, run the fast check (`PAN-HARNESS.md` → "Project checks"). Report any pre-existing failure.
+6. Read other files when needed via `PAN-HARNESS.md` → "Map".
 
 ## Workflow
 
@@ -43,7 +44,7 @@ A request that names a worker-agent (`pan-harness/workers.md`) or asks about wor
 - **Check every claim.** A fact from a document, a README example or an old report is `unverified` until checked; in a report, keep `verified` and `unverified` apart. A session's state (waits for the owner, works, done) is such a claim: read it in the same turn (`get_session` or `list_events`, and the git log of its folder) before you report it.
 - **Before and after.** Record the state before a change, compare after it.
 - **Small, reversible steps.** Check after each step; know the way back beforehand, say it in the plan.
-- **Speak in numbers.** Measure sizes, times and counts.
+- **Check while you work.** Run the fast check after app changes. See the result before reporting it.
 - **Keep the scope.** Change only what was asked; a problem found on the way goes to the owner and into `plan.md`.
 - **Delegate reading.** When your agent can start sub-agents, hand a side task whose raw output you will not need again (a broad search, many files to read, a long test or log output, a fresh review of finished work) to a sub-agent on the model and effort of `pan-harness/playbooks/delegation.md` → `Model and effort`; keep the decisions, the plan and the edits yourself. How: `pan-harness/playbooks/delegation.md`.
 - **Usage limit.** An agent that can see the 5-hour usage limit reads it before each bigger step: each sub-agent or session it starts (several started at once count as one), each test, build or behaviour-test run, each `handoff.md` step, and any step over 20 tool calls. With under 10% left, it leaves the work ready for another agent, stops, tells the owner another agent can go on from it and asks whether to wait or go on (`playbooks/large-task.md` → `Usage limit`).

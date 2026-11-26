@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PlanShift</title>
+  </head>
+  <body>
+    <main>
+      <header><h1>PlanShift</h1><span id="source" hidden>Local fixture</span></header>
+      <section aria-labelledby="state">
+        <p id="state" role="status">Connecting to PlanShift…</p>
+        <h2 id="location" hidden></h2>
+        <p id="time" hidden></p>
+        <button id="seen" type="button" hidden>Confirm seen</button>
+      </section>
+      <form id="pair" hidden>
+        <label for="code">Viewer code</label>
+        <input id="code" type="password" autocomplete="off" required>
+        <button type="submit">Connect</button>
+      </form>
+      <p id="device" role="status"></p>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

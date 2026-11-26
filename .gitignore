@@ -4,7 +4,13 @@
 # <<< pan-harness tools <<<
 
 # Local credentials
-**/.tgcloud/credentials
+**/.tgcloud/
 .env
 .env.*
 !.env.example
+
+# Local PlanShift build, state and deployment inputs
+/app/node_modules/
+/app/dist/
+/app/.planshift/
+/app/tgcloud/lib/config.js
