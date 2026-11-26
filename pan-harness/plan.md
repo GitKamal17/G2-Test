@@ -4,7 +4,7 @@ All open work, of every kind. Delete done work (its entry stays in `history/`). 
 
 ## 1. Queue
 
-- PlanShift live demo verification. When the dedicated test bot and group are ready, bring up the HTTPS relay, deploy the Serverless handler and prove a real group update plus an official simulator acknowledgment. Follow `README.md` and `project/planshift.md`.
+- Verify Telegram → Serverless → HTTPS relay → simulator once the tunnel is approved. Setup and criteria are in `README.md` and `project/planshift.md`.
 
 ## 2. Scheduled
 
@@ -18,4 +18,4 @@ All open work, of every kind. Delete done work (its entry stays in `history/`). 
 
 ## 4. Later and watch
 
-- Record the live test outcome after the owner creates the dedicated bot and test group.
+- Record the end-to-end outcome when the Telegram command reaches the relay through the deployed Serverless handler.
