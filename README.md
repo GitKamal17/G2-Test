@@ -17,6 +17,8 @@ npm run build
 npm run fixture
 ```
 
+If port 5173 is already in use, run `curl -fsS http://127.0.0.1:5173/api/config`. If it reports `"fixture":true`, reuse the existing PlanShift fixture. Otherwise, start it with `PORT=5175 npm run fixture`, use port 5175 in the simulator URL, and pass `PORT=5175` before the fixture update command.
+
 In another terminal, launch the official Even Hub desktop simulator:
 
 ```sh
