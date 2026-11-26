@@ -10,13 +10,13 @@ The first implementation runs locally. See `project/planshift.md` for the planne
 
 | Component | Purpose | Location | Details |
 |---|---|---|---|
-| PlanShift app and demo | Official simulator fixture verified | `app/` | `project/planshift.md` |
+| PlanShift app and demo | Live Telegram and official simulator verified | `app/` | `project/planshift.md` |
 
 ## External services
 
 | Service | Purpose | Limits | Secret name |
 |---|---|---|---|
-| Telegram Serverless | Bot runtime implementation awaiting deployment | Mini App endpoints require Telegram context. See `project/planshift.md`. | `TGCLOUD_TOKEN` |
+| Telegram Serverless | Deployed bot runtime for the dedicated test group | Mini App endpoints require Telegram context. See `project/planshift.md`. | `TGCLOUD_TOKEN` |
 | Even Hub | G2 WebView and simulator | Active-app display | None |
 
 ## Secrets

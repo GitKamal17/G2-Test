@@ -4,7 +4,7 @@ All open work, of every kind. Delete done work (its entry stays in `history/`). 
 
 ## 1. Queue
 
-- Verify Telegram → Serverless → HTTPS relay → simulator once an approved tunnel is available. Setup and criteria are in `README.md` and `project/planshift.md`.
+- Prepare the hackathon submission. Requirements are in `project/planshift.md`.
 
 ## 2. Scheduled
 
@@ -18,4 +18,4 @@ All open work, of every kind. Delete done work (its entry stays in `history/`). 
 
 ## 4. Later and watch
 
-- Record the end-to-end outcome when the Telegram command reaches the relay through the deployed Serverless handler.
+- Before recording, check that the temporary tunnel and local simulator are still running.
